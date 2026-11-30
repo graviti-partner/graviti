@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://graviti-partner.com/sitemap.xml
